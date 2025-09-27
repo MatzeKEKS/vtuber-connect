@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "name": "Matze",
+        "channel": "Matze Ch.",
+        "platform": "YouTube",
+        "debut_date": "2016-12-01",
+        "image": "/vtuber/profil/Matze.jpg",
+        "description": "Depressed Demnon"
+    },
+    {
+        "id": 2,
+        "name": "Foxii",
+        "channel": "Foxii Ch.",
+        "platform": "YouTube",
+        "debut_date": "2020-09-13",
+        "image": "/vtuber/profil/Foxii.jpg",
+        "description": "Königliche Kitsune"
+    },
+    {
+        "id": 3,
+        "name": "Saitashi",
+        "channel": "Saitashi Ch.",
+        "platform": "YouTube",
+        "debut_date": "2020-09-13",
+        "image": "/vtuber/profil/Saitashi.jpg",
+        "description": "Fuchs Knight"
+    },
+    {
+        "id": 4,
+        "name": "IcyHime",
+        "channel": "IcyHime Ch.",
+        "platform": "YouTube",
+        "debut_date": "2020-09-13",
+        "image": "/vtuber/profil/IcyHime.jpg",
+        "description": "Spinnen Königin"
+    },
+    {
+        "id": 5,
+        "name": "Hoshizuki",
+        "channel": "Hoshizuki Ch.",
+        "platform": "YouTube",
+        "debut_date": "2020-09-13",
+        "image": "/vtuber/profil/Hoshizuki.jpg",
+        "description": "Kitsune Shrine Maiden"
+    },
+    {
+        "id": 6,
+        "name": "Starlit",
+        "channel": "Starlit Ch.",
+        "platform": "YouTube",
+        "debut_date": "2016-12-01",
+        "image": "/vtuber/profil/Starlit.png",
+        "description": "Starlit Furry."
+    },
+    {
+        "id": 7,
+        "name": "Astralynia",
+        "channel": "Astralynia Ch.",
+        "platform": "YouTube",
+        "debut_date": "2020-09-13",
+        "image": "/vtuber/profil/Astralynia.jpg",
+        "description": "Wächterin des magischen Waldes"
+    },
+    {
+        "id": 8,
+        "name": "KitePnP",
+        "channel": "KitePnP Ch.",
+        "platform": "YouTube",
+        "debut_date": "2020-09-13",
+        "image": "/vtuber/profil/KitePnP.jpg",
+        "description": "KitePnP"
+    }
+]
