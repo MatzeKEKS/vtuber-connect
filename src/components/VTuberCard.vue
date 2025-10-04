@@ -3,8 +3,8 @@
     <div class="vtuber-cards">
 
         <!-- Beispielhafte VTuber-Karten -->
-        <img class="vtuber-image" :src="image">
-        <h1>{{ name }}</h1>
+        <img class="vtuber-img" :src="img">
+        <h1 :style="{ color }" style="margin: 0;">{{ name }}</h1>
 
     </div>
 
@@ -18,9 +18,9 @@ export default {
     name: "VTuberCard",
     props: {
         // Du kannst hier Props definieren, wenn du Daten von der Elternkomponente erhalten möchtest
-        image: String,
+        img: String,
         name: String,
-        description: String
+        color: { type: String, default: '#fff' }
     },
 
 };
@@ -34,13 +34,13 @@ export default {
     flex-direction: column;
     align-items: center;
     cursor: pointer;
-    padding: 10px;
+    padding: 5px;
     margin: 10px;
     gap: 10px;
     width: fit-content;
-    background: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(110, 110, 110, 0.6);
-    border-radius: 50px;
+    border-radius: 25px;
     box-shadow: 0 12px 15px rgba(0, 0, 0, 0.6);
     transition: transform 0.2s;
 }
@@ -49,15 +49,11 @@ export default {
     transform: scale(1.05);
 }
 
-.vtuber-image {
+.vtuber-img {
     width: 250px;
     height: 250px;
     border-radius: 25%;
     display: block;
-}
-
-h1 {
-    margin: 0;
 }
 
 </style>

@@ -18,9 +18,11 @@ export default {
 body {
     min-height: 100%;
     margin: 0;
-    background: black;
+    background: linear-gradient(#10002B, #9D4EDD) fixed no-repeat;
     color: white;
 }
+
+/* ------------------ Font Styles ------------------ */
 
 /* normal */
 @font-face {

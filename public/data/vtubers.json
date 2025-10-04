@@ -1,74 +1,82 @@
 [
     {
         "id": 1,
-        "name": "Matze",
+        "name": "MatzeKEKS",
+        "color": "black",
         "channel": "Matze Ch.",
         "platform": "YouTube",
         "debut_date": "2016-12-01",
-        "image": "/vtuber/profil/Matze.jpg",
-        "description": "Depressed Demnon"
+        "img": "/vtuber/profil/Matze.jpg",
+        "description": "Ein depresiver Dämon, der versucht die Welt in's Chaos zu stürzen. 😈"
     },
     {
         "id": 2,
         "name": "Foxii",
+        "color": "red",
         "channel": "Foxii Ch.",
         "platform": "YouTube",
         "debut_date": "2020-09-13",
-        "image": "/vtuber/profil/Foxii.jpg",
+        "img": "/vtuber/profil/Foxii.jpg",
         "description": "Königliche Kitsune"
     },
     {
         "id": 3,
         "name": "Saitashi",
+        "color": "blue",
         "channel": "Saitashi Ch.",
         "platform": "YouTube",
         "debut_date": "2020-09-13",
-        "image": "/vtuber/profil/Saitashi.jpg",
+        "img": "/vtuber/profil/Saitashi.jpg",
         "description": "Fuchs Knight"
     },
     {
         "id": 4,
         "name": "IcyHime",
+        "color": "cyan",
         "channel": "IcyHime Ch.",
         "platform": "YouTube",
         "debut_date": "2020-09-13",
-        "image": "/vtuber/profil/IcyHime.jpg",
+        "img": "/vtuber/profil/IcyHime.jpg",
         "description": "Spinnen Königin"
     },
     {
         "id": 5,
         "name": "Hoshizuki",
+        "color": "yellow",
         "channel": "Hoshizuki Ch.",
         "platform": "YouTube",
         "debut_date": "2020-09-13",
-        "image": "/vtuber/profil/Hoshizuki.jpg",
+        "img": "/vtuber/profil/Hoshizuki.jpg",
         "description": "Kitsune Shrine Maiden"
     },
     {
         "id": 6,
         "name": "Starlit",
+        "color": "gray",
         "channel": "Starlit Ch.",
         "platform": "YouTube",
         "debut_date": "2016-12-01",
-        "image": "/vtuber/profil/Starlit.png",
+        "img": "/vtuber/profil/Starlit.png",
         "description": "Starlit Furry."
     },
     {
         "id": 7,
         "name": "Astralynia",
+        "color": "green",
         "channel": "Astralynia Ch.",
         "platform": "YouTube",
         "debut_date": "2020-09-13",
-        "image": "/vtuber/profil/Astralynia.jpg",
+        "img": "/vtuber/profil/Astralynia.jpg",
         "description": "Wächterin des magischen Waldes"
     },
     {
         "id": 8,
         "name": "KitePnP",
+        "color": "pink",
         "channel": "KitePnP Ch.",
         "platform": "YouTube",
         "debut_date": "2020-09-13",
-        "image": "/vtuber/profil/KitePnP.jpg",
+        "img": "/vtuber/profil/KitePnP.jpg",
         "description": "KitePnP"
     }
 ]
