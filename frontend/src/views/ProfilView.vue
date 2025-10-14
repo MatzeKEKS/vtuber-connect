@@ -68,6 +68,7 @@ export default{
     },
 
     mounted () { this.load() },
+
     // Falls man von /user/matze → /user/foxii navigiert, ohne die Seite zu verlassen
     watch: { name () { this.load() } }
 }
